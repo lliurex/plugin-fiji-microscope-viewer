@@ -13,7 +13,7 @@ Rules-Requires-Root: no
 
 Package: microscope-viewer-imagej
 Architecture: any
-Depends: ${shlibs:Depends}, ${misc:Depends}, default-jre (>= 2:1.8) | java8-runtime, imagej
+Depends: ${shlibs:Depends}, ${misc:Depends}, default-jre (>= 2:1.8) | java8-runtime, imagej,ffmpeg
 Description: Plugin de captura para microscopios USB en Linux.
  El proyecto abre una imagen de color a **1280×720**, con botones para zoom,
  fotografía JPEG y vídeo MP4. La salida se guarda con fecha y hora en la
