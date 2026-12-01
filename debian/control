@@ -6,7 +6,7 @@ Uploaders: juanma1980 <juanma1980@protonmail.com>
 Build-Depends: debhelper-compat (= 13), libtoon-dev, libcvd-dev,
  libgvars3-dev, libblas-dev | libatlas-base-dev, liblapack-dev |
  libatlas-base-dev, libtoon-dev, libtoontag-dev, default-jdk-headless,
- libij-java, libf2c2-dev, dh-python
+ libij-java, libf2c2-dev, dh-python, ffmpeg
 Standards-Version: 4.5.1
 Homepage: https://github.com/Robot-Edu1/plugin-fiji-microscope-viewer
 Rules-Requires-Root: no
